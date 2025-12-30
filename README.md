@@ -1,6 +1,6 @@
 ### Hello There...
 
-#### 🎩 @LordPercivalXII here, formerly @TwelfthDoctor1
+#### 🎩 (@LordPercivalXII)[https://github.com/LordPercivalXII] here, formerly @TwelfthDoctor1
 
 This is just a redirect account to my actual account, due to username changes.
 
